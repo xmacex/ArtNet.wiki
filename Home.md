@@ -2,6 +2,7 @@ Welcome to the ArtNet wiki!
 
 * [[Setup]]
 * [[Implementation Questions]]
+* [[Training]]
 
 ## Models
 * PeopleArt -> Some other paper
