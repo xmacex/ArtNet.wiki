@@ -4,6 +4,7 @@ Welcome to the ArtNet wiki!
 * [[Implementation Questions]]
 * [[Training]]
 * [[Predicting]]
+* [[Luis Notes]]
 
 ## Models
 * PeopleArt -> Some other paper
