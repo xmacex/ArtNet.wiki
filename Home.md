@@ -5,6 +5,7 @@ Welcome to the ArtNet wiki!
 * [[Training]]
 * [[Predicting]]
 * [[Luis Notes]]
+* [[Random Ideas]]
 
 ## Models
 * PeopleArt -> Some other paper
